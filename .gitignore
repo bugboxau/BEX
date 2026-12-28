@@ -3,3 +3,5 @@ node_modules
 .netlify/
 dist/
 BEX.git/
+# Never commit this key file
+\# press Enter to accept defaults*
